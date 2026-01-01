@@ -1,6 +1,6 @@
 {
-  "name": "dtasn",
-  "homepage": "https://chandramoui.github.io/DTASN",
+  "name": "dt-assignment",
+  "homepage": " https://chandramoui.github.io/dt-assignment/",
   "private": true,
   "version": "0.0.0",
   "type": "module",
@@ -9,7 +9,7 @@
     "build": "vite build",
     "lint": "eslint .",
     "preview": "vite preview",
-    "typecheck": "tsc --noEmit -p tsconfig.app.json"
+    "typecheck": "tsc --noEmit -p tsconfig.app.json",
     "predeploy": "npm run build",
     "deploy": "gh-pages -d dist"
   },
